@@ -378,10 +378,10 @@ AddonFactory:OnPlayerLogin(function()
 		ClearAvailableRewards()
 	end)
 	addon:ListenTo("UNIT_INVENTORY_CHANGED", function(event, unit)
-        if unit == "player" then
-            ScanStats()
-        end
-    end)
+		if unit == "player" then
+			ScanStats()
+		end
+	end)
 	addon:ListenTo("WEEKLY_REWARDS_UPDATE", function() 
 		ScanRewards()
 		ScanMythicPlusBestForMapInfo()
